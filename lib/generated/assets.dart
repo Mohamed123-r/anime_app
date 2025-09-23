@@ -13,14 +13,22 @@ class Assets {
   static const String imagesBaner1 = 'assets/images/baner1.png';
   static const String imagesBanner2 = 'assets/images/Banner2.png';
   static const String imagesBanner3 = 'assets/images/Banner3.png';
+  static const String imagesDetailsBackground = 'assets/images/details_background.png';
+  static const String imagesDetailsImage = 'assets/images/details_image.png';
+  static const String imagesDetalisTitle = 'assets/images/detalis_title.png';
+  static const String imagesEye = 'assets/images/eye.svg';
   static const String imagesGon = 'assets/images/gon.png';
   static const String imagesGroup = 'assets/images/Group.svg';
+  static const String imagesHandsClapping = 'assets/images/HandsClapping.svg';
   static const String imagesHome2 = 'assets/images/home-2.svg';
   static const String imagesLanguage = 'assets/images/language.svg';
   static const String imagesLuffy = 'assets/images/Luffy.png';
+  static const String imagesNar = 'assets/images/Nar.svg';
   static const String imagesNaruto = 'assets/images/Naruto.png';
   static const String imagesSearchNormal = 'assets/images/search-normal.svg';
+  static const String imagesSeason = 'assets/images/season.svg';
   static const String imagesSetting = 'assets/images/setting.svg';
+  static const String imagesSolarStopwatch = 'assets/images/solar_stopwatch.svg';
   static const String imagesStar1 = 'assets/images/Star1.png';
 
 }

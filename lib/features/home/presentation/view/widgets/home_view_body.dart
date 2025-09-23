@@ -1,9 +1,11 @@
 import 'package:anime_app/core/utils/app_color.dart';
 import 'package:anime_app/features/home/presentation/view/widgets/top_characters_item.dart';
 import 'package:flutter/material.dart';
+import 'package:persistent_bottom_nav_bar/persistent_bottom_nav_bar.dart';
 
 import '../../../../../core/utils/app_text_style.dart';
 import '../../../../../generated/assets.dart';
+import '../details_view.dart';
 import 'banner_item.dart';
 
 import 'category_button_item.dart';
@@ -117,8 +119,16 @@ class _HomeViewBodyState extends State<HomeViewBody> {
                         right: index == bannerData.length - 1 ? 12 : 0,
                       ),
                       child: InkWell(
-                        onTap: () {},
-                        borderRadius: BorderRadius.circular(12) ,
+                        onTap: () {
+                          PersistentNavBarNavigator.pushNewScreen(
+                            context,
+                            screen: DetailsView(),
+                            withNavBar: false,
+                            pageTransitionAnimation:
+                                PageTransitionAnimation.cupertino,
+                          );
+                        },
+                        borderRadius: BorderRadius.circular(12),
                         child: BannerItem(
                           imagePath: bannerData[index]['imagePath'],
                           title: bannerData[index]['title'],

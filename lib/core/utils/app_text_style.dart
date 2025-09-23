@@ -24,11 +24,26 @@ abstract class AppTextStyles {
       color: Colors.black,
       fontFamily:  'Raleway',
     );
+  } static TextStyle style14W500Medium(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveScaleFactor(context, fontSize: 14),
+      fontWeight: FontWeight.w500,
+      color: Colors.black,
+      fontFamily:  'Raleway',
+    );
   }
   static TextStyle style14W600SemiBold(BuildContext context) {
     return TextStyle(
       fontSize: getResponsiveScaleFactor(context, fontSize: 14),
       fontWeight: FontWeight.w600,
+      color: Colors.black,
+      fontFamily:  'Raleway',
+    );
+  }
+  static TextStyle style13W400(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveScaleFactor(context, fontSize: 13),
+      fontWeight: FontWeight.w400,
       color: Colors.black,
       fontFamily:  'Raleway',
     );

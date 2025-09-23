@@ -1,3 +1,4 @@
+import 'package:anime_app/generated/assets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
@@ -8,31 +9,34 @@ class CustomButton extends StatelessWidget {
   const CustomButton({
     super.key,
     required this.title,
-    required this.icon,
+    this.icon,
     this.color = AppColors.purpleColor2,
     this.isMinWidth = false,
+    required this.onPressed,
   });
 
   final String title;
 
-  final String icon;
+  final String? icon;
 
   final Color color;
 
   final bool isMinWidth;
+  final VoidCallback onPressed;
 
   @override
   Widget build(BuildContext context) {
     return MaterialButton(
-      onPressed: () {},
+      onPressed: onPressed,
       minWidth: isMinWidth ? 160 : MediaQuery.of(context).size.width,
-      height: 44,
+      height: 46,
       color: color,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
       child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          SvgPicture.asset(icon),
-          SizedBox(width: 8),
+          icon == null ? const SizedBox() : SvgPicture.asset(icon!),
+          SizedBox(width: icon != null ? 8 : 0),
           Text(
             title,
             style: AppTextStyles.style14W600SemiBold(

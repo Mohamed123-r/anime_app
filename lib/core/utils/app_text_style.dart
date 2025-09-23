@@ -17,6 +17,14 @@ abstract class AppTextStyles {
       fontFamily:  'Raleway',
     );
   }
+  static TextStyle style22W700Bold(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveScaleFactor(context, fontSize: 22),
+      fontWeight: FontWeight.w700,
+      color: Colors.black,
+      fontFamily:  'Raleway',
+    );
+  }
   static TextStyle style14W700Bold(BuildContext context) {
     return TextStyle(
       fontSize: getResponsiveScaleFactor(context, fontSize: 14),

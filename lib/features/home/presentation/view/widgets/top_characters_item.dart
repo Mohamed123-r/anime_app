@@ -5,7 +5,11 @@ import '../../../../../core/utils/app_text_style.dart';
 import '../../../../../generated/assets.dart';
 
 class TopCharactersItem extends StatelessWidget {
-  const TopCharactersItem({super.key});
+  const TopCharactersItem({super.key, required this.imagePath, required this.name, required this.anime});
+
+  final String imagePath ;
+  final String name ;
+  final String anime ;
 
   @override
   Widget build(BuildContext context) {
@@ -21,16 +25,16 @@ class TopCharactersItem extends StatelessWidget {
           ClipRRect(
             borderRadius: const BorderRadius.all(Radius.circular(1200)),
             child: Image.asset(
-              Assets.imagesGon,
+           imagePath   ,
               width: 92,
               height: 92,
               fit: BoxFit.cover,
             ),
           ),
           SizedBox(height: 3),
-          Text('Gon Freecss', style: AppTextStyles.style16W600Bold(context)),
+          Text( name , style: AppTextStyles.style16W600Bold(context)),
           Text(
-            'Hunter x Hunter',
+        anime     ,
             style: AppTextStyles.style14W600SemiBold(
               context,
             ).copyWith(color: AppColors.greyColor),

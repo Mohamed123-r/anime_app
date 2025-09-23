@@ -41,6 +41,14 @@ abstract class AppTextStyles {
       fontFamily:  'Raleway',
     );
   }
+  static TextStyle style12W600SemiBold(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveScaleFactor(context, fontSize: 12),
+      fontWeight: FontWeight.w600,
+      color: Colors.black,
+      fontFamily:  'Raleway',
+    );
+  }
 }
 
 double getResponsiveScaleFactor(

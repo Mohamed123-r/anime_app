@@ -4,16 +4,19 @@ import '../../../../../core/utils/app_color.dart';
 import '../../../../../core/utils/app_text_style.dart';
 
 class CategoryButtonItem extends StatelessWidget {
-  const CategoryButtonItem({super.key, required this.title, required this.onPressed});
+  const CategoryButtonItem({super.key, required this.title, required this.onPressed, required this.color, required this.textColor});
 
 
   final String title ;
   final VoidCallback onPressed ;
+  final Color color  ;
+  final Color textColor  ;
 
   @override
   Widget build(BuildContext context) {
     return MaterialButton(
-      color: AppColors.purpleColor,
+      elevation: 0,
+      color: color ,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(20),
         side: const BorderSide(color: Colors.black12),
@@ -25,7 +28,7 @@ class CategoryButtonItem extends StatelessWidget {
         title  ,
         style: AppTextStyles.style14W700Bold(
           context,
-        ).copyWith(color: AppColors.whiteColor),
+        ).copyWith(color: textColor ),
       ),
     );
   }
